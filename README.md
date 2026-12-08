@@ -76,3 +76,8 @@ Vercel, as a Next.js project (build `pnpm build`). `vercel.json` sets the framew
 ## Missing assets
 
 None: every file the pages reference was downloaded (`scrape/missing-assets.txt` is empty).
+
+## Search and AI search
+
+- December 2026: titles and descriptions on Hormone Health (the hormone clinic page, for "hormone clinic London" and "hormonal imbalance treatment"), Hormonal Health (the list of conditions, so the two no longer compete), Brain Health (qEEG brain mapping in London), Bloating & IBS (specialist in London), and the Neurological and Digestive lists. The Neurological list names "qEEG brain mapping".
+- `public/llms.txt`: a plain summary of the clinic, its locations and its main pages, for AI search engines.

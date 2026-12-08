@@ -13,13 +13,13 @@
     {
       "tag": "title",
       "attrs": {},
-      "text": "Hormone Optimisation, Harley Street | Schoeman Clinic"
+      "text": "Hormone Clinic in London: Hormonal Imbalance Treatment | Schoeman Clinic"
     },
     {
       "tag": "meta",
       "attrs": {
         "name": "description",
-        "content": "Specialist, clinician-led hormone care on Harley Street, in Wimbledon and online, personalised to your physiology rather than a template."
+        "content": "Hormone clinic on Harley Street, in Wimbledon and online. Clinician-led testing and treatment for hormonal imbalance in women and men, personalised to you."
       }
     },
     {
@@ -47,14 +47,14 @@
       "tag": "meta",
       "attrs": {
         "property": "og:title",
-        "content": "Hormone Optimisation, Harley Street | Schoeman Clinic"
+        "content": "Hormone Clinic in London: Hormonal Imbalance Treatment | Schoeman Clinic"
       }
     },
     {
       "tag": "meta",
       "attrs": {
         "property": "og:description",
-        "content": "Specialist, clinician-led hormone care on Harley Street, in Wimbledon and online, personalised to your physiology rather than a template."
+        "content": "Hormone clinic on Harley Street, in Wimbledon and online. Clinician-led testing and treatment for hormonal imbalance in women and men, personalised to you."
       }
     },
     {
@@ -82,7 +82,7 @@
       "tag": "meta",
       "attrs": {
         "property": "article:modified_time",
-        "content": "2026-08-28T08:47:33+00:00"
+        "content": "2026-12-08T09:00:00+00:00"
       }
     },
     {
@@ -105,7 +105,7 @@
         "type": "application/ld+json",
         "class": "yoast-schema-graph"
       },
-      "text": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\",\"name\":\"Hormone Optimisation, Harley Street | Schoeman Clinic\",\"isPartOf\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#website\"},\"datePublished\":\"2026-07-27T20:53:50+00:00\",\"dateModified\":\"2026-08-28T08:47:33+00:00\",\"description\":\"Specialist, clinician-led hormone care on Harley Street, in Wimbledon and online, personalised to your physiology rather than a template.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/#breadcrumb\"},\"inLanguage\":\"en-GB\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/theschoemanclinic.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Hormone Health &#038; Optimisation\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#website\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/\",\"name\":\"The Schoeman Clinic\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/theschoemanclinic.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-GB\"},{\"@type\":[\"MedicalClinic\",\"Organization\"],\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#organization\",\"name\":\"The Schoeman Clinic\",\"alternateName\":\"Schoeman Clinic\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/wp-content\\/uploads\\/2026\\/08\\/schoeman-clinic-logo.png\",\"contentUrl\":\"https:\\/\\/theschoemanclinic.com\\/wp-content\\/uploads\\/2026\\/08\\/schoeman-clinic-logo.png\",\"width\":989,\"height\":491,\"caption\":\"The Schoeman Clinic\"},\"image\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/profile.php?id=61573288663320\",\"https:\\/\\/www.instagram.com\\/schoemanclinic\",\"https:\\/\\/www.linkedin.com\\/company\\/theschoemanclinic\\/\"],\"medicalSpecialty\":[\"Endocrine\",\"PrimaryCare\"],\"telephone\":\"+442030063224\",\"email\":\"info@theschoemanclinic.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"96 Harley Street\",\"addressLocality\":\"London\",\"postalCode\":\"W1G 7HY\",\"addressCountry\":\"GB\"},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"17:00\"}],\"location\":[{\"@type\":\"Place\",\"name\":\"The Schoeman Clinic, Harley Street\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"96 Harley Street\",\"addressLocality\":\"London\",\"postalCode\":\"W1G 7HY\",\"addressCountry\":\"GB\"},\"telephone\":\"+442030063224\"},{\"@type\":\"Place\",\"name\":\"The Schoeman Clinic, Wimbledon Village\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4 St Marks Place, Wimbledon\",\"addressLocality\":\"London\",\"postalCode\":\"SW19 7NP\",\"addressCountry\":\"GB\"},\"telephone\":\"+442030063224\"}]}]}"
+      "text": "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\",\"name\":\"Hormone Clinic in London: Hormonal Imbalance Treatment | Schoeman Clinic\",\"isPartOf\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#website\"},\"datePublished\":\"2026-07-27T20:53:50+00:00\",\"dateModified\":\"2026-12-08T09:00:00+00:00\",\"description\":\"Hormone clinic on Harley Street, in Wimbledon and online. Clinician-led testing and treatment for hormonal imbalance in women and men, personalised to you.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/#breadcrumb\"},\"inLanguage\":\"en-GB\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/hormone-health\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/theschoemanclinic.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Hormone Health &#038; Optimisation\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#website\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/\",\"name\":\"The Schoeman Clinic\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/theschoemanclinic.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-GB\"},{\"@type\":[\"MedicalClinic\",\"Organization\"],\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#organization\",\"name\":\"The Schoeman Clinic\",\"alternateName\":\"Schoeman Clinic\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-GB\",\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/theschoemanclinic.com\\/wp-content\\/uploads\\/2026\\/08\\/schoeman-clinic-logo.png\",\"contentUrl\":\"https:\\/\\/theschoemanclinic.com\\/wp-content\\/uploads\\/2026\\/08\\/schoeman-clinic-logo.png\",\"width\":989,\"height\":491,\"caption\":\"The Schoeman Clinic\"},\"image\":{\"@id\":\"https:\\/\\/theschoemanclinic.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/profile.php?id=61573288663320\",\"https:\\/\\/www.instagram.com\\/schoemanclinic\",\"https:\\/\\/www.linkedin.com\\/company\\/theschoemanclinic\\/\"],\"medicalSpecialty\":[\"Endocrine\",\"PrimaryCare\"],\"telephone\":\"+442030063224\",\"email\":\"info@theschoemanclinic.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"96 Harley Street\",\"addressLocality\":\"London\",\"postalCode\":\"W1G 7HY\",\"addressCountry\":\"GB\"},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"17:00\"}],\"location\":[{\"@type\":\"Place\",\"name\":\"The Schoeman Clinic, Harley Street\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"96 Harley Street\",\"addressLocality\":\"London\",\"postalCode\":\"W1G 7HY\",\"addressCountry\":\"GB\"},\"telephone\":\"+442030063224\"},{\"@type\":\"Place\",\"name\":\"The Schoeman Clinic, Wimbledon Village\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4 St Marks Place, Wimbledon\",\"addressLocality\":\"London\",\"postalCode\":\"SW19 7NP\",\"addressCountry\":\"GB\"},\"telephone\":\"+442030063224\"}]}]}"
     },
     {
       "tag": "script",
