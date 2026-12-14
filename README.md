@@ -10,7 +10,7 @@ A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeSc
 | `src/app/global-not-found.tsx` | The 404 page, for every unknown address. |
 | `src/app/sitemap.ts`, `public/robots.txt`, `next.config.ts` | Sitemap, robots file, and redirects from old WordPress addresses. |
 | `src/components/PageDocument.tsx` | Puts a page together: its `<head>`, and the shell every page shares around its content. |
-| `src/components/layout/` | `Header`, `Footer`, `MobileMenu`, `SearchOverlay`, `VideoModal`, `Preloader` (home page only). |
+| `src/components/layout/` | `Header`, `Footer`, `MobileMenu`, `SearchOverlay`, `VideoModal`, `Preloader` (home page only), and `LandingHeader`: campaign pages whose JSON sets `"landing": {"cta": {"label", "href"}}` get the logo and that one button at the top instead of the site navigation, search and menu. |
 | `src/components/head/` | Favicons, the page's SEO tags, analytics, and the WordPress and theme stylesheets. |
 | `src/components/cookies/CookieConsent.tsx` | The CookieYes banner's settings, styles and template. |
 | `src/components/scripts/` | `ThemeScripts` loads the cookie banner script, `site.js` and the page's own scripts. `SearchCatalog` is the list the search suggests from. |
