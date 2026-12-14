@@ -18,9 +18,13 @@ A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeSc
 | `src/data/search-catalog.json` | The pages and text the search dialog suggests. |
 | `src/inline/` | Scripts and styles printed inline in the `<head>`, byte for byte as WordPress printed them. |
 | `src/config/links.ts` | The portal login address. Change it here when the portal moves to the clinic's domain. |
+| `src/config/prices.ts` | Prices quoted in page copy. Page JSON writes `{{BRIDGE_PRICE}}` (or `{{BRIDGE_BOOKING_URL}}` from `links.ts`) and `src/lib/pages.ts` fills it in, so each value lives in one place; an unknown name fails the build. |
+| `src/styles/tailwind.css` | Tailwind CSS v4 for new markup, with the `tw:` prefix (see below). |
 | `public/wp-content/` | The theme's `site.css`, `custom.css`, `site.js` and page scripts, fonts and media, byte for byte as on the live site. |
 
-The live theme is a frozen Tailwind build (`site.css`) plus hand-written CSS (`custom.css`) and vanilla scripts, so those are served as they are: no Tailwind is compiled here yet.
+The live theme is a frozen Tailwind build (`site.css`) plus hand-written CSS (`custom.css`) and vanilla scripts, so those are served as they are, and only the classes the old site used exist in them.
+
+New markup uses Tailwind CSS v4, compiled here (`src/styles/tailwind.css`, `postcss.config.mjs`) with the `tw:` prefix: `tw:flex`, `tw:md:grid-cols-12`, `tw:text-bronze`. The prefix keeps it apart from the frozen build, and it adds utilities only (no preflight), so the migrated pages do not change. Colours and fonts are the theme's own variables (`bronze`, `foreground`, `muted-foreground`, `stone-warm`, `font-serif`…). It reads classes from `src/data/pages`, `src/components` and `src/app`.
 
 ### The theme scripts and React
 
@@ -57,7 +61,10 @@ node scripts/extract.mjs    # rebuild src/data/pages from scrape/raw (overwrites
 
 ## What differs from the live site
 
+- **Patient Portal**: a labelled button beside search in the header (an icon on phones), and links in the Patients menu, the mobile menu and the footer. All go to `PORTAL_LOGIN_URL`.
 - **Navigation** (`src/config/navigation.ts`, shared by the header's mega menu and the mobile menu): Approach and The Clinic are one "About" menu; Conditions comes before Services; a new "Patients" menu gathers New Patients, Pricing, FAQs, Book a Follow-up, Repeat Prescription and Patient Portal; "Journal" reads "Insights" (the address stays `/journal/`, the listing's title is "Insights & Research"). The footer's columns follow the same groups. Repeat Prescription goes to the Typeform until the portal takes those requests (`REPEAT_PRESCRIPTION_URL` in `src/config/links.ts`). `compare-text.mjs` reports these menu links as differences on every page.
+- **Share images**: each page has its own 1200×630 PNG (`/og/<page>.png`), made at build time by `src/app/og/[...slug]/route.tsx` from the page's title, in the site's type (Cormorant Garamond and Inter, from `@fontsource`) and colours. `src/lib/og.ts` puts it in the page's `og:image` and `twitter:image` in place of WordPress's shared WebP. The URLs use the production domain, so link previews only work once the site is live there.
+- **SEO fixes**: the Insights listing's pages 2 and 3 have their own titles; three titles over 60 characters were shortened, and descriptions that WordPress had cut off mid-sentence with "…" were rewritten to under 155; the sitemap gives each page's last-modified date.
 - **Styles for the additions** are in `src/styles/site-additions.css`: the theme's Tailwind build is frozen, so only the classes the live site used exist.
 - **No WordPress**: feeds, the REST API, oEmbed and admin are gone. Old sitemap and feed addresses redirect.
 - **Cookie banner**: the CookieYes (Cookie Law Info) plugin's front end is kept as it is (GPL), so the banner, preferences and revisit button look and behave the same, and analytics still load only after consent. It makes no calls to WordPress.
@@ -69,6 +76,15 @@ Page content lives in `src/data/pages/*.json`: the SEO tags and the markup of `<
 
 Next steps: turn the page sections into React components with Tailwind compiled from source, and move journal articles into MDX.
 
+## The twelve-week bridge (not published yet)
+
+`/twelve-week-bridge/` is the campaign page for Cécile Vallée's coaching programme, built from Gina's copy. Until Gina approves it:
+
+- it is `noindex, nofollow`, so it stays out of the sitemap; it is not in the site search (`search-catalog.json`), `llms.txt` or the navigation;
+- its share image tags are written in its JSON, because `lib/og.ts` only adds them to indexed pages.
+
+To publish: set `robots` to `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`, remove the hand-written `og:image*` and `twitter:image` tags (the generated ones take over), and add the page to the search catalogue. Still open: the price (`BRIDGE_PRICE`, £445 against £360 in the working notes), the booking link (`BRIDGE_BOOKING_URL` points at the page's own contact strip until Clinic Hub takes bookings with payment), Cécile's campaign portrait (a 4:5 placeholder in the hero), the medical wording Gina must approve, the cancellation and refund policy, and the empty price cells in the table.
+
 ## Deploying
 
 Vercel, as a Next.js project (build `pnpm build`). `vercel.json` sets the framework to Next.js, because the Vercel project was first set up for the Astro build (output `dist`); once this is on `main`, set the project's Framework Preset to Next.js and clear any Output Directory override in Project Settings → Build and Deployment. Vercel Web Analytics and Speed Insights are in the page (`PageDocument`); turn both on in the project's Analytics and Speed Insights tabs on Vercel, or they collect nothing. They use no cookies, so they run without consent, unlike Google Analytics and the Meta pixel. Point `theschoemanclinic.com` at it only when the clinic is ready to switch off WordPress. Third-party forms (LeadConnector), bookings (LeadConnector, Semble), Typeform and Google Maps are embedded with their original IDs.
@@ -76,3 +92,8 @@ Vercel, as a Next.js project (build `pnpm build`). `vercel.json` sets the framew
 ## Missing assets
 
 None: every file the pages reference was downloaded (`scrape/missing-assets.txt` is empty).
+
+## Search and AI search
+
+- December 2026: titles and descriptions on Hormone Health (the hormone clinic page, for "hormone clinic London" and "hormonal imbalance treatment"), Hormonal Health (the list of conditions, so the two no longer compete), Brain Health (qEEG brain mapping in London), Bloating & IBS (specialist in London), and the Neurological and Digestive lists. The Neurological list names "qEEG brain mapping".
+- `public/llms.txt`: a plain summary of the clinic, its locations and its main pages, for AI search engines.
