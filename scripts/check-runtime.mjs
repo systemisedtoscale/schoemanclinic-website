@@ -46,7 +46,8 @@ async function check(path) {
     await opener.click({ timeout: 3000 }).catch(() => {});
     await page.waitForTimeout(400);
     if (!(await page.locator("#tsc-menu.is-open").count())) problems.push("menu did not open");
-  } else problems.push("menu button not found");
+    // Landing pages have no menu at all.
+  } else if (await page.locator("#tsc-menu").count()) problems.push("menu button not found");
 
   if (problems.length) {
     failures++;

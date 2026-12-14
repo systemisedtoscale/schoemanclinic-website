@@ -11,6 +11,7 @@ import { AppIcons, SiteIcons } from "@/components/head/SiteIcons";
 import { ThemeStyles, WordPressStyles } from "@/components/head/Styles";
 import { CookieBannerTemplate, CookieConsentHead } from "@/components/cookies/CookieConsent";
 import { Header } from "@/components/layout/Header";
+import { LandingHeader } from "@/components/layout/LandingHeader";
 import { Footer } from "@/components/layout/Footer";
 import { MobileMenu } from "@/components/layout/MobileMenu";
 import { Preloader } from "@/components/layout/Preloader";
@@ -40,16 +41,23 @@ export function PageDocument({ page, children }: { page: PageData; children: Rea
       <body className={page.bodyClass} suppressHydrationWarning>
         {page.preloader && <Preloader />}
         <div className="min-h-screen bg-background text-foreground">
-          <Header />
-          <div className="mega-scrim" id="mega-scrim"></div>
+          {page.landing ? (
+            <LandingHeader {...page.landing} />
+          ) : (
+            <>
+              <Header />
+              <div className="mega-scrim" id="mega-scrim"></div>
+            </>
+          )}
           {children}
           <Footer />
         </div>
-        <SearchOverlay />
-        <MobileMenu />
+        {/* A landing page's header has no search or menu button to open these. */}
+        {!page.landing && <SearchOverlay />}
+        {!page.landing && <MobileMenu />}
         <VideoModal />
         <CookieBannerTemplate />
-        <SearchCatalog />
+        {!page.landing && <SearchCatalog />}
         {page.scripts.includes("ghl-form") && <LeadConnectorForm />}
         {/* Its own boundary, last in the page: React hydrates boundaries in order, so the scripts start
             only after everything above them (Next's metadata included) has hydrated. */}

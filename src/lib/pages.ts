@@ -25,6 +25,9 @@ export type ThemeStyle = "article" | "bio";
 /** Scripts a page may load after site.js (see components/scripts/ThemeScripts). */
 export type PageScript = "article" | "ghl-form" | "comment-reply" | "faq" | "team-filter" | "bio";
 
+/** A campaign landing page's options: its header carries this call to action instead of the site navigation. */
+export type LandingOptions = { cta: { label: string; href: string } };
+
 /** A page of the site: src/data/pages/<slug>.json. */
 export type PageData = {
   /** The page's address, with leading and trailing slashes ("/" for the home page). */
@@ -37,6 +40,8 @@ export type PageData = {
   scripts: PageScript[];
   /** The home page's opening animation. */
   preloader?: boolean;
+  /** A campaign landing page: no site navigation, search or menu at the top. */
+  landing?: LandingOptions;
   /** The markup inside <main id="content">. */
   main: string;
 };
