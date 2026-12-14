@@ -3,11 +3,17 @@
 // scripts ran, and on a phone-sized screen the menu opens and the footer columns fold.
 //   pnpm build && pnpm start -p 4329
 //   node scripts/check-runtime.mjs [origin]
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { chromium } from "playwright";
 
 const ORIGIN = process.argv[2] ?? "http://127.0.0.1:4329";
-const pages = JSON.parse(await readFile(new URL("../scrape/pages.json", import.meta.url), "utf8"));
+// Every page in src/data/pages, so pages added since the scrape are checked too.
+const DATA = new URL("../src/data/pages/", import.meta.url);
+const pages = await Promise.all(
+  (await readdir(DATA))
+    .filter((file) => file.endsWith(".json"))
+    .map(async (file) => JSON.parse(await readFile(new URL(file, DATA), "utf8")).path),
+);
 // Third-party embeds (forms, maps, analytics) may log errors of their own when blocked or offline.
 const IGNORE = /msgsndr|leadconnector|typeform|google|facebook|semble|ERR_|Failed to load resource/i;
 

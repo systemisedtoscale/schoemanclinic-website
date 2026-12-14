@@ -18,9 +18,13 @@ A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeSc
 | `src/data/search-catalog.json` | The pages and text the search dialog suggests. |
 | `src/inline/` | Scripts and styles printed inline in the `<head>`, byte for byte as WordPress printed them. |
 | `src/config/links.ts` | The portal login address. Change it here when the portal moves to the clinic's domain. |
+| `src/config/prices.ts` | Prices quoted in page copy. Page JSON writes `{{BRIDGE_PRICE}}` (or `{{BRIDGE_BOOKING_URL}}` from `links.ts`) and `src/lib/pages.ts` fills it in, so each value lives in one place; an unknown name fails the build. |
+| `src/styles/tailwind.css` | Tailwind CSS v4 for new markup, with the `tw:` prefix (see below). |
 | `public/wp-content/` | The theme's `site.css`, `custom.css`, `site.js` and page scripts, fonts and media, byte for byte as on the live site. |
 
-The live theme is a frozen Tailwind build (`site.css`) plus hand-written CSS (`custom.css`) and vanilla scripts, so those are served as they are: no Tailwind is compiled here yet.
+The live theme is a frozen Tailwind build (`site.css`) plus hand-written CSS (`custom.css`) and vanilla scripts, so those are served as they are, and only the classes the old site used exist in them.
+
+New markup uses Tailwind CSS v4, compiled here (`src/styles/tailwind.css`, `postcss.config.mjs`) with the `tw:` prefix: `tw:flex`, `tw:md:grid-cols-12`, `tw:text-bronze`. The prefix keeps it apart from the frozen build, and it adds utilities only (no preflight), so the migrated pages do not change. Colours and fonts are the theme's own variables (`bronze`, `foreground`, `muted-foreground`, `stone-warm`, `font-serif`…). It reads classes from `src/data/pages`, `src/components` and `src/app`.
 
 ### The theme scripts and React
 
@@ -71,6 +75,15 @@ node scripts/extract.mjs    # rebuild src/data/pages from scrape/raw (overwrites
 Page content lives in `src/data/pages/*.json`: the SEO tags and the markup of `<main>`. Small text changes can be made there. To add a journal article, copy an existing article's JSON, change the path, SEO tags and markup, and add a card for it on `journal.json` and the home page. The header, footer and menus are React components in `src/components/layout`.
 
 Next steps: turn the page sections into React components with Tailwind compiled from source, and move journal articles into MDX.
+
+## The twelve-week bridge (not published yet)
+
+`/twelve-week-bridge/` is the campaign page for Cécile Vallée's coaching programme, built from Gina's copy. Until Gina approves it:
+
+- it is `noindex, nofollow`, so it stays out of the sitemap; it is not in the site search (`search-catalog.json`), `llms.txt` or the navigation;
+- its share image tags are written in its JSON, because `lib/og.ts` only adds them to indexed pages.
+
+To publish: set `robots` to `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`, remove the hand-written `og:image*` and `twitter:image` tags (the generated ones take over), and add the page to the search catalogue. Still open: the price (`BRIDGE_PRICE`, £445 against £360 in the working notes), the booking link (`BRIDGE_BOOKING_URL` points at the page's own contact strip until Clinic Hub takes bookings with payment), Cécile's campaign portrait (a 4:5 placeholder in the hero), the medical wording Gina must approve, the cancellation and refund policy, and the empty price cells in the table.
 
 ## Deploying
 
