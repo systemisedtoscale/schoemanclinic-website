@@ -2,6 +2,7 @@ import { Suspense, type ReactNode } from "react";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "@/styles/site-additions.css";
+import "@/styles/tailwind.css";
 import type { PageData } from "@/lib/pages";
 import { seoWithShareImage } from "@/lib/og";
 import { Analytics } from "@/components/head/Analytics";

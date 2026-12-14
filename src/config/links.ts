@@ -9,3 +9,10 @@ export const PORTAL_LOGIN_URL = "https://schoemanclinic.systemizedtoscale.com/lo
  * portal (PORTAL_LOGIN_URL) once the portal takes repeat prescription requests.
  */
 export const REPEAT_PRESCRIPTION_URL = "https://form.typeform.com/to/Q98AOXB0";
+
+/**
+ * Where the twelve-week bridge's "Start your 12 weeks" buttons go. PROVISIONAL: the contact strip at the
+ * foot of its own page (WhatsApp, email, phone). Point it at the Clinic Hub booking-with-payment page
+ * once that exists; the page's JSON writes {{BRIDGE_BOOKING_URL}} and picks this up.
+ */
+export const BRIDGE_BOOKING_URL = "#enquiry";

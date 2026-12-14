@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import { BRIDGE_BOOKING_URL } from "@/config/links";
+import { BRIDGE_PRICE } from "@/config/prices";
 
 /** One tag of a page's SEO block: title, meta, canonical and pagination links, JSON-LD. */
 export type SeoTag = {
@@ -40,6 +42,21 @@ export type PageData = {
 };
 
 const DIR = path.join(process.cwd(), "src/data/pages");
+
+/**
+ * Values that page JSON names as {{NAME}} rather than writing out, so they live in one place: prices
+ * (config/prices.ts) and booking links (config/links.ts). A name that is not here fails the build.
+ */
+const PLACEHOLDERS: Record<string, string> = { BRIDGE_PRICE, BRIDGE_BOOKING_URL };
+
+function fillPlaceholders(json: string, file: string): string {
+  return json.replace(/\{\{([A-Z_]+)\}\}/g, (_, name: string) => {
+    const value = PLACEHOLDERS[name];
+    if (value === undefined) throw new Error(`src/data/pages/${file}: unknown placeholder {{${name}}}`);
+    return JSON.stringify(value).slice(1, -1); // as a JSON string's contents
+  });
+}
+
 const NOT_FOUND_PATH = "/404/";
 
 let cache: PageData[] | undefined;
@@ -49,7 +66,7 @@ export function allPages(): PageData[] {
   cache ??= fs
     .readdirSync(DIR)
     .filter((file) => file.endsWith(".json"))
-    .map((file) => JSON.parse(fs.readFileSync(path.join(DIR, file), "utf8")) as PageData)
+    .map((file) => JSON.parse(fillPlaceholders(fs.readFileSync(path.join(DIR, file), "utf8"), file)) as PageData)
     .sort((a, b) => a.path.localeCompare(b.path));
   return cache;
 }
