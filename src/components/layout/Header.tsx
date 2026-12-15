@@ -1,4 +1,4 @@
-import { PORTAL_LOGIN_URL } from "@/config/links";
+import { PORTAL_LINKS_LIVE, PORTAL_LOGIN_URL } from "@/config/links";
 import { isMenu, NAVIGATION, type NavLink, type NavMenu } from "@/config/navigation";
 
 /** The fixed site header: logo, main navigation (mega menu), search, Patient Portal, booking and the menu button. */
@@ -50,6 +50,7 @@ export function Header() {
                 <path d="m20 20-3.5-3.5"></path>
               </svg>
             </button>
+            {PORTAL_LINKS_LIVE ? (
             <a
               href={PORTAL_LOGIN_URL}
               aria-label="Patient Portal"
@@ -70,6 +71,7 @@ export function Header() {
               </svg>
               <span className="hidden md:inline">Patient Portal</span>
             </a>
+            ) : null}
             <a
               href="/book/"
               aria-label="Book a Discovery Call"

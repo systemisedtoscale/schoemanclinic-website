@@ -1,4 +1,4 @@
-import { PORTAL_LOGIN_URL } from "@/config/links";
+import { PORTAL_LINKS_LIVE, PORTAL_LOGIN_URL } from "@/config/links";
 import { isMenu, NAVIGATION, type NavMenu } from "@/config/navigation";
 
 /** The full-screen menu opened by the header's menu button (site.js). */
@@ -37,9 +37,11 @@ export function MobileMenu() {
               </a>
             ),
           )}
-          <a className="tsc-menu__nav-link" href={PORTAL_LOGIN_URL}>
-            Patient Portal
-          </a>
+          {PORTAL_LINKS_LIVE ? (
+            <a className="tsc-menu__nav-link" href={PORTAL_LOGIN_URL}>
+              Patient Portal
+            </a>
+          ) : null}
         </nav>
         <nav className="tsc-menu__social" aria-label="Social media">
           {" "}
