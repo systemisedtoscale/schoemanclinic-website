@@ -1,4 +1,4 @@
-import { PORTAL_LOGIN_URL, REPEAT_PRESCRIPTION_URL } from "@/config/links";
+import { PORTAL_LINKS_LIVE, PORTAL_LOGIN_URL, REPEAT_PRESCRIPTION_URL } from "@/config/links";
 import type { NavLink } from "@/config/navigation";
 
 /** The site footer. site.js turns its columns into accordions on small screens. */
@@ -130,8 +130,12 @@ export function Footer() {
               { label: "Book a Follow-up", href: "/existing-patients/" },
               { label: "Pricing", href: "/pricing/" },
               { label: "FAQs", href: "/faqs/" },
-              { label: "Repeat Prescription", href: REPEAT_PRESCRIPTION_URL, external: true },
-              { label: "Patient Portal", href: PORTAL_LOGIN_URL },
+              ...(PORTAL_LINKS_LIVE
+                ? [
+                    { label: "Repeat Prescription", href: REPEAT_PRESCRIPTION_URL, external: true },
+                    { label: "Patient Portal", href: PORTAL_LOGIN_URL },
+                  ]
+                : []),
               { label: "Contact", href: "/contact/" },
             ]}
           />

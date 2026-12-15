@@ -2,6 +2,12 @@
  * Links that may change: the patient portal and the booking systems. Change them here only.
  * The portal moves to the clinic's own domain (for example portal.theschoemanclinic.com) later.
  */
+/**
+ * The Patient Portal and Repeat Prescription links show only when this is true. Off until Clinic Hub
+ * opens to patients (Dr Schoeman, 15 December 2026): until then the site shows neither link.
+ */
+export const PORTAL_LINKS_LIVE = false;
+
 export const PORTAL_LOGIN_URL = "https://schoemanclinic.systemizedtoscale.com/login";
 
 /**
