@@ -3,5 +3,5 @@
  * in, so a price changes here and nowhere else.
  */
 
-/** The twelve-week bridge, everything included. PENDING Gina's confirmation (the working notes say £360). */
+/** The twelve-week bridge, everything included. Confirmed by Dr Schoeman, 15 December 2026. */
 export const BRIDGE_PRICE = "£445";

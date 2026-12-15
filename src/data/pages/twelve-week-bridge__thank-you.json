@@ -1,0 +1,134 @@
+{
+  "path": "/twelve-week-bridge/thank-you/",
+  "lang": "en-GB",
+  "bodyClass": "wp-singular page-template page-template-templates page wp-embed-responsive wp-theme-schoeman-clinic page-twelve-week-bridge-thank-you",
+  "seo": [
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "robots",
+        "content": "noindex, nofollow"
+      }
+    },
+    {
+      "tag": "title",
+      "attrs": {},
+      "text": "Thank you: your twelve weeks with Cécile | Schoeman Clinic"
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "description",
+        "content": "Thank you for starting the twelve-week bridge. The clinic will be in touch to book your initial audit with Cécile Vallée."
+      }
+    },
+    {
+      "tag": "link",
+      "attrs": {
+        "rel": "canonical",
+        "href": "https://theschoemanclinic.com/twelve-week-bridge/thank-you/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:locale",
+        "content": "en_GB"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:type",
+        "content": "article"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:title",
+        "content": "Thank you: your twelve weeks with Cécile | Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:description",
+        "content": "Thank you for starting the twelve-week bridge. The clinic will be in touch to book your initial audit with Cécile Vallée."
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:url",
+        "content": "https://theschoemanclinic.com/twelve-week-bridge/thank-you/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:site_name",
+        "content": "The Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image",
+        "content": "https://theschoemanclinic.com/og/twelve-week-bridge.png"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image:width",
+        "content": "1200"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image:height",
+        "content": "630"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image:type",
+        "content": "image/png"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image:alt",
+        "content": "The twelve-week bridge: health coaching with Cécile Vallée"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "twitter:image",
+        "content": "https://theschoemanclinic.com/og/twelve-week-bridge.png"
+      }
+    }
+  ],
+  "wordpressStyles": [],
+  "themeStyles": [],
+  "scripts": [],
+  "landing": {
+    "cta": {
+      "label": "About the twelve weeks",
+      "href": "/twelve-week-bridge/"
+    }
+  },
+  "main": "\n<!-- Where Stripe's payment page for the twelve-week bridge returns after payment (the payment link's\n     \"After payment\" redirect). noindex, not in the sitemap or navigation. Says nothing about the payment\n     itself: Stripe emails the receipt, and the clinic sees the payment in Stripe. -->\n<section class=\"tw:bg-background\">\n<div class=\"tw:mx-auto tw:grid tw:max-w-[1440px] tw:grid-cols-1 tw:gap-12 tw:px-6 tw:pt-32 tw:pb-20 tw:md:px-12 tw:md:pt-40 tw:md:pb-28 tw:lg:grid-cols-12 tw:lg:items-center tw:lg:gap-16\">\n<div class=\"tw:lg:col-span-7\">\n<h1 class=\"tsc-about-hero__title font-serif\">Thank you. <span class=\"italic text-[color:var(--bronze)]\">Your twelve weeks start here.</span></h1>\n<p class=\"tsc-about-hero__lede\">Your place on the twelve-week bridge is confirmed, and Stripe has emailed your receipt.</p>\n<p class=\"tw:mt-6 tw:max-w-[36rem] tw:text-[1.02rem] tw:leading-[1.85] tw:text-muted-foreground\">Within one working day, the clinic will contact you to book your initial audit with Cécile, a 45-minute video session. Before it, please keep a three-day food diary: what you eat and drink, and when. Cécile looks at it with you in the session.</p>\n<p class=\"tw:mt-6 tw:max-w-[36rem] tw:text-[1.02rem] tw:leading-[1.85] tw:text-muted-foreground\">If you would like to book sooner, or have a question, contact us below.</p>\n</div>\n<figure class=\"tw:m-0 tw:w-full tw:max-w-[28rem] tw:lg:col-span-5 tw:lg:justify-self-end\">\n<img src=\"/wp-content/uploads/2026/09/cecile-vallee-20261005-900x600.webp\" srcset=\"/wp-content/uploads/2026/09/cecile-vallee-20261005-768x512.webp 768w, /wp-content/uploads/2026/09/cecile-vallee-20261005-900x600.webp 900w, /wp-content/uploads/2026/09/cecile-vallee-20261005.webp 1024w\" sizes=\"(min-width: 1024px) 28rem, 100vw\" style=\"object-position: 52% 20%\" width=\"1200\" height=\"1500\" alt=\"Portrait of Cécile Vallée, Longevity and Functional Medicine Health Coach at The Schoeman Clinic\" class=\"tw:block tw:aspect-[4/5] tw:h-auto tw:w-full tw:object-cover\" decoding=\"async\" fetchpriority=\"high\">\n</figure>\n</div>\n</section>\n<section class=\"tw:bg-stone-warm\" aria-label=\"Contact the clinic\">\n<div class=\"tw:mx-auto tw:max-w-[1440px] tw:px-6 tw:py-16 tw:md:px-12 tw:md:py-24\">\n<div class=\"tsc-calendar-booking__contact\">\n\t\t\t\t<div class=\"tsc-calendar-booking__contact-label\">Speak with us</div>\n\t\t\t\t<div class=\"tsc-calendar-booking__channels\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://wa.me/447426494321\">\n\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-mark\">\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20 11.5Z\" /><path d=\"M9 9.2c.3 1.6 2.2 3.5 3.8 3.8l1-1.2 1.9.8v1.3c-2.4.5-5.7-2.2-6.5-4.5l1.2-1 .6-1.9H9.6Z\" /></svg>\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-label\">WhatsApp</span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-value\">+44 7426 494 321</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"mailto:info@theschoemanclinic.com\">\n\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-mark\">\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" /><path d=\"m3.6 6 8.4 6.4L20.4 6\" /></svg>\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-label\">Email</span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-value\">info@theschoemanclinic.com</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"tel:+442030063224\">\n\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-mark\">\n\t\t\t\t\t\t\t\t<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 3h2.8l1.4 3.8-2 1.4a12.3 12.3 0 0 0 5.1 5.1l1.4-2L19 12.7v2.8a2 2 0 0 1-2.2 2A14.4 14.4 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z\" /></svg>\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-label\">Phone</span>\n\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-value\">+44 (0)20 3006 3224</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"tsc-calendar-booking__channel-note\">Mon – Fri · 9am – 5pm GMT</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n</div>\n</section>\n"
+}
