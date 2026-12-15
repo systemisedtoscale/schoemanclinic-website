@@ -1,6 +1,6 @@
 # The Schoeman Clinic website
 
-A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeScript), made from the live WordPress site's own markup, styles and scripts. Every page keeps its address, text, links, images, animations and SEO tags, and is pre-rendered as static HTML. A **Patient Login** link to the Clinic Hub portal has been added.
+A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeScript), made from the live WordPress site's own markup, styles and scripts. Every page keeps its address, text, links, images, animations and SEO tags, and is pre-rendered as static HTML. A **Patient Portal** link to Clinic Hub is built in but hidden, with the Repeat Prescription link, until the portal opens to patients (`PORTAL_LINKS_LIVE` in `src/config/links.ts`).
 
 ## How it is built
 

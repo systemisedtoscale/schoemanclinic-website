@@ -1,4 +1,4 @@
-import { PORTAL_LOGIN_URL, REPEAT_PRESCRIPTION_URL } from "@/config/links";
+import { PORTAL_LINKS_LIVE, PORTAL_LOGIN_URL, REPEAT_PRESCRIPTION_URL } from "@/config/links";
 
 /** A link in a menu. External links open in a new tab. */
 export type NavLink = { label: string; href: string; external?: boolean };
@@ -101,8 +101,12 @@ export const NAVIGATION: NavItem[] = [
         heading: "Existing Patients",
         links: [
           { label: "Book a Follow-up", href: "/existing-patients/" },
-          { label: "Repeat Prescription", href: REPEAT_PRESCRIPTION_URL, external: true },
-          { label: "Patient Portal", href: PORTAL_LOGIN_URL },
+          ...(PORTAL_LINKS_LIVE
+            ? [
+                { label: "Repeat Prescription", href: REPEAT_PRESCRIPTION_URL, external: true },
+                { label: "Patient Portal", href: PORTAL_LOGIN_URL },
+              ]
+            : []),
         ],
       },
     ],
