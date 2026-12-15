@@ -17,8 +17,9 @@ export const PORTAL_LOGIN_URL = "https://schoemanclinic.systemizedtoscale.com/lo
 export const REPEAT_PRESCRIPTION_URL = "https://form.typeform.com/to/Q98AOXB0";
 
 /**
- * Where the twelve-week bridge's "Start your 12 weeks" buttons go. PROVISIONAL: the contact strip at the
- * foot of its own page (WhatsApp, email, phone). Point it at the Clinic Hub booking-with-payment page
- * once that exists; the page's JSON writes {{BRIDGE_BOOKING_URL}} and picks this up.
+ * Where the twelve-week bridge's "Start your 12 weeks" buttons go: Clinic Hub makes a fresh £445 Stripe
+ * payment page there and sends the visitor to it; after paying they come back to
+ * /twelve-week-bridge/thank-you/. If Stripe cannot be reached, Clinic Hub sends them to this page's
+ * contact strip instead. Change the host when the portal moves to the clinic's own domain.
  */
-export const BRIDGE_BOOKING_URL = "#enquiry";
+export const BRIDGE_BOOKING_URL = "https://schoemanclinic.systemizedtoscale.com/pay/twelve-week-bridge";
