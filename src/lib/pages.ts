@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { BRIDGE_BOOKING_URL } from "@/config/links";
+import { BRIDGE_BOOKING_URL, GUIDE_PDF_URL } from "@/config/links";
 import { BRIDGE_PRICE } from "@/config/prices";
 
 /** One tag of a page's SEO block: title, meta, canonical and pagination links, JSON-LD. */
@@ -52,7 +52,7 @@ const DIR = path.join(process.cwd(), "src/data/pages");
  * Values that page JSON names as {{NAME}} rather than writing out, so they live in one place: prices
  * (config/prices.ts) and booking links (config/links.ts). A name that is not here fails the build.
  */
-const PLACEHOLDERS: Record<string, string> = { BRIDGE_PRICE, BRIDGE_BOOKING_URL };
+const PLACEHOLDERS: Record<string, string> = { BRIDGE_PRICE, BRIDGE_BOOKING_URL, GUIDE_PDF_URL };
 
 function fillPlaceholders(json: string, file: string): string {
   return json.replace(/\{\{([A-Z_]+)\}\}/g, (_, name: string) => {

@@ -1,0 +1,79 @@
+{
+  "path": "/womens-health-guide/not-sent/",
+  "lang": "en-GB",
+  "bodyClass": "wp-singular page-template page-template-templates page wp-embed-responsive wp-theme-schoeman-clinic page-womens-health-guide-not-sent",
+  "seo": [
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "robots",
+        "content": "noindex, nofollow"
+      }
+    },
+    {
+      "tag": "title",
+      "attrs": {},
+      "text": "Please try again | Schoeman Clinic"
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "description",
+        "content": "Where the women's health list signup goes if it could not be sent."
+      }
+    },
+    {
+      "tag": "link",
+      "attrs": {
+        "rel": "canonical",
+        "href": "https://theschoemanclinic.com/womens-health-guide/not-sent/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:locale",
+        "content": "en_GB"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:type",
+        "content": "article"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:title",
+        "content": "Please try again | Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:description",
+        "content": "Where the women's health list signup goes if it could not be sent."
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:url",
+        "content": "https://theschoemanclinic.com/womens-health-guide/not-sent/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:site_name",
+        "content": "The Schoeman Clinic"
+      }
+    }
+  ],
+  "wordpressStyles": [],
+  "themeStyles": [],
+  "scripts": [],
+  "main": "\n<!-- Where the women&#x27;s health list signup goes if it could not be sent. noindex, not in the sitemap or navigation. -->\n<section class=\"tw:bg-background\">\n<div class=\"tw:mx-auto tw:max-w-[1440px] tw:px-6 tw:pt-32 tw:pb-24 tw:md:px-12 tw:md:pt-40 tw:md:pb-32\">\n<div class=\"eyebrow tw:mb-6\">The women's health list</div>\n<h1 class=\"tsc-about-hero__title font-serif\">Sorry, <span class=\"italic text-[color:var(--bronze)]\">that did not go through</span></h1>\n<p class=\"tsc-about-hero__lede\">We could not add you to the list just now. Please check your email address and try again, or email us at <a href=\"mailto:info@theschoemanclinic.com\" class=\"tw:underline\">info@theschoemanclinic.com</a>.</p>\n<p class=\"tsc-about-hero__lede\">The guide itself is free to download, with no form to fill in.</p>\n<div class=\"tsc-about-hero__actions\"><a class=\"btn-luxe\" href=\"/womens-health-guide/#join\">Try again</a><a class=\"btn-luxe\" href=\"{{GUIDE_PDF_URL}}\" target=\"_blank\" rel=\"noopener\">Download the guide</a></div>\n</div>\n</section>\n"
+}

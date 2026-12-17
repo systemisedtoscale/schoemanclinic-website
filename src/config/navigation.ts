@@ -95,6 +95,7 @@ export const NAVIGATION: NavItem[] = [
           { label: "New Patients", href: "/new-patients/" },
           { label: "Pricing", href: "/pricing/" },
           { label: "FAQs", href: "/faqs/" },
+          { label: "Women's Health Guide", href: "/womens-health-guide/" },
         ],
       },
       {
