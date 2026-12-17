@@ -30,7 +30,7 @@ FAQ = [
   ("Is the guide free?", "Yes. You can download it straight away, with no form to fill in."),
   ("Who wrote it?", "Dr Gina Schoeman, Founder and Medical Director of The Schoeman Clinic, with the clinic's team. Each chapter has evidence notes, and the sources are listed at the end."),
   ("Does the guide replace seeing a doctor?", "No. It is education, not a diagnosis or a prescription. It suggests questions to bring to your own doctor, and the symptoms that need prompt medical attention."),
-  ("What is the women's health list?", "An email from the clinic's doctors about once a month: short, evidence-based notes on women's health and longevity, and first notice of talks and events. We ask you to confirm your email address first, and you can leave at any time."),
+  ("What is the women's health list?", "Emails from the clinic's doctors: a series of six over your first five weeks, then about once a month. Short, evidence-based notes on women's health and longevity, and first notice of talks and events. We ask you to confirm your email address first, and you can leave at any time."),
 ]
 
 def faq_html():
@@ -62,7 +62,7 @@ def signup_form(heading_id, heading, lede):
 <h2 id="{heading_id}" class="{H2}">{heading}</h2>
 <p class="{P} tw:mt-6">{lede}</p>
 <ul class="tw:mt-8 tw:list-disc tw:space-y-3 tw:pl-5 tw:marker:text-bronze tw:text-[1rem] tw:leading-[1.7] tw:text-foreground">
-<li>A short, evidence-based note from our doctors, about once a month</li>
+<li>Six short, evidence-based notes from our doctors over your first five weeks, then about one a month</li>
 <li>Clear answers to the questions women ask us most: hormones, sleep, weight and energy</li>
 <li>First notice of talks, events and new services</li>
 </ul>
@@ -265,6 +265,12 @@ pages["womens-health-guide__joined.json"] = simple("/womens-health-guide/joined/
   ["We have sent you an email to confirm your address. Please click the button in it, and your welcome email will follow. If it has not arrived in a few minutes, please check your spam or promotions folder.",
    "In the meantime, the Women's Health &amp; Longevity Guide is yours to read."],
   download_button("Download the guide") + '<a class="btn-ghost-luxe" href="/womens-health-guide/">Back to the guide</a>')
+pages["womens-health-guide__confirmed.json"] = simple("/womens-health-guide/confirmed/", "page-womens-health-guide-confirmed",
+  "You are on the list | Schoeman Clinic", "Where the confirmation button in the women's health list email leads.",
+  "Thank you,", "you are on the list",
+  ["Your place on the women's health list is confirmed. Your welcome email is on its way, then six short notes follow over your first five weeks, and after that about one a month: one subject at a time, explained clearly, from hormones and sleep to metabolism and the markers worth knowing.",
+   "You can leave at any time, with the link at the foot of every email."],
+  download_button("Download the guide") + '<a class="btn-ghost-luxe" href="/journal/">Read the journal</a>')
 pages["womens-health-guide__not-sent.json"] = simple("/womens-health-guide/not-sent/", "page-womens-health-guide-not-sent",
   "Please try again | Schoeman Clinic", "Where the women's health list signup goes if it could not be sent.",
   "Sorry,", "that did not go through",
