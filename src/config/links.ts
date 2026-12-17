@@ -23,3 +23,10 @@ export const REPEAT_PRESCRIPTION_URL = "https://form.typeform.com/to/Q98AOXB0";
  * contact strip instead. Change the host when the portal moves to the clinic's own domain.
  */
 export const BRIDGE_BOOKING_URL = "https://schoemanclinic.systemizedtoscale.com/pay/twelve-week-bridge";
+
+/**
+ * The Women's Health & Longevity Guide (PDF), hosted in GoHighLevel's media library. Free to download
+ * from /womens-health-guide/, with no form in front of it. Replace this address when Dr Schoeman's edited
+ * edition is uploaded.
+ */
+export const GUIDE_PDF_URL = "https://files.leadconnectorhq.com/file/6b24142ef58d5b79e4fe898a/schoeman-longevity-guide-womens-health.pdf";
