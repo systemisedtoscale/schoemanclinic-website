@@ -1,0 +1,79 @@
+{
+  "path": "/womens-health-guide/joined/",
+  "lang": "en-GB",
+  "bodyClass": "wp-singular page-template page-template-templates page wp-embed-responsive wp-theme-schoeman-clinic page-womens-health-guide-joined",
+  "seo": [
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "robots",
+        "content": "noindex, nofollow"
+      }
+    },
+    {
+      "tag": "title",
+      "attrs": {},
+      "text": "You're on the list | Schoeman Clinic"
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "description",
+        "content": "Where the women's health list signup goes once someone has joined."
+      }
+    },
+    {
+      "tag": "link",
+      "attrs": {
+        "rel": "canonical",
+        "href": "https://theschoemanclinic.com/womens-health-guide/joined/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:locale",
+        "content": "en_GB"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:type",
+        "content": "article"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:title",
+        "content": "You're on the list | Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:description",
+        "content": "Where the women's health list signup goes once someone has joined."
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:url",
+        "content": "https://theschoemanclinic.com/womens-health-guide/joined/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:site_name",
+        "content": "The Schoeman Clinic"
+      }
+    }
+  ],
+  "wordpressStyles": [],
+  "themeStyles": [],
+  "scripts": [],
+  "main": "\n<!-- Where the women&#x27;s health list signup goes once someone has joined. noindex, not in the sitemap or navigation. -->\n<section class=\"tw:bg-background\">\n<div class=\"tw:mx-auto tw:max-w-[1440px] tw:px-6 tw:pt-32 tw:pb-24 tw:md:px-12 tw:md:pt-40 tw:md:pb-32\">\n<div class=\"eyebrow tw:mb-6\">The women's health list</div>\n<h1 class=\"tsc-about-hero__title font-serif\">Thank you, <span class=\"italic text-[color:var(--bronze)]\">you're on the list</span></h1>\n<p class=\"tsc-about-hero__lede\">Your welcome email is on its way. If it has not arrived in a few minutes, please check your spam or promotions folder.</p>\n<p class=\"tsc-about-hero__lede\">In the meantime, the Women's Health &amp; Longevity Guide is yours to read.</p>\n<div class=\"tsc-about-hero__actions\"><a class=\"btn-luxe\" href=\"{{GUIDE_PDF_URL}}\" target=\"_blank\" rel=\"noopener\">Download the guide</a><a class=\"btn-ghost-luxe\" href=\"/womens-health-guide/\">Back to the guide</a></div>\n</div>\n</section>\n"
+}
