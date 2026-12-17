@@ -4,7 +4,7 @@ import { NextResponse, type NextRequest } from "next/server";
  * The women's health list signup on /womens-health-guide/ posts here. It checks the form, then passes the
  * person's first name and email to the clinic's GoHighLevel inbound webhook, whose address stays on the
  * server (GHL_GUIDE_WEBHOOK_URL in Vercel) and never appears in the page. GoHighLevel's workflow creates
- * or updates the contact, tags it and sends the welcome email.
+ * or finds the contact and asks the person to confirm by email (double opt-in) before anything else is sent.
  *
  * Works without JavaScript: the form posts normally and the visitor is sent on to a thank-you page, or to
  * a "please try again" page if anything goes wrong. A hidden field that people leave empty catches most
@@ -12,6 +12,7 @@ import { NextResponse, type NextRequest } from "next/server";
  */
 
 const JOINED = "/womens-health-guide/joined/";
+const CONSENT_VERSION = "2026-12-17";
 const NOT_SENT = "/womens-health-guide/not-sent/";
 const EMAIL = /^[^\s@<>()[\]\\,;:"]{1,64}@[^\s@<>()[\]\\,;:"]{1,250}\.[A-Za-z]{2,}$/;
 /** The only host a GoHighLevel inbound webhook lives on. */
@@ -27,9 +28,8 @@ function field(form: FormData, name: string): string {
 }
 
 export async function POST(request: NextRequest) {
-  // Only the site's own pages may post here.
-  const origin = request.headers.get("origin");
-  if (origin && origin !== request.nextUrl.origin) return new NextResponse(null, { status: 403 });
+  // Only the site's own pages may post here. Browsers always send Origin with a form post.
+  if (request.headers.get("origin") !== request.nextUrl.origin) return new NextResponse(null, { status: 403 });
 
   let form: FormData;
   try {
@@ -62,6 +62,8 @@ export async function POST(request: NextRequest) {
         list: "womens-health-list",
         consent: "Joined the women's health list on theschoemanclinic.com/womens-health-guide/",
         consent_at: new Date().toISOString(),
+        // The date of the signup wording on the page; change it whenever that wording changes.
+        consent_version: CONSENT_VERSION,
       }),
       signal: AbortSignal.timeout(8000),
       cache: "no-store",
