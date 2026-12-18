@@ -1,0 +1,107 @@
+{
+  "path": "/privacy/connected-devices/",
+  "lang": "en-GB",
+  "bodyClass": "wp-singular page-template page-template-templates page-template-privacy page-template-templatesprivacy-php page page-connected-devices wp-embed-responsive wp-theme-schoeman-clinic page-privacy",
+  "seo": [
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "robots",
+        "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      }
+    },
+    {
+      "tag": "title",
+      "attrs": {},
+      "text": "Connected Devices and AI | Privacy | The Schoeman Clinic"
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "description",
+        "content": "How The Schoeman Clinic uses data from Oura, WHOOP and Garmin devices that patients choose to connect, who processes it, how our AI assistant is used, and how to withdraw."
+      }
+    },
+    {
+      "tag": "link",
+      "attrs": {
+        "rel": "canonical",
+        "href": "https://theschoemanclinic.com/privacy/connected-devices/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:locale",
+        "content": "en_GB"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:type",
+        "content": "article"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:title",
+        "content": "Connected Devices and AI | Privacy | The Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:description",
+        "content": "How The Schoeman Clinic uses data from Oura, WHOOP and Garmin devices that patients choose to connect, who processes it, how our AI assistant is used, and how to withdraw."
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:url",
+        "content": "https://theschoemanclinic.com/privacy/connected-devices/"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:site_name",
+        "content": "The Schoeman Clinic"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/profile.php?id=61573288663320"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "article:modified_time",
+        "content": "2026-12-18T12:00:00+00:00"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "property": "og:image",
+        "content": "https://theschoemanclinic.com/wp-content/themes/schoeman-clinic/assets/hero-poster.webp"
+      }
+    },
+    {
+      "tag": "meta",
+      "attrs": {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      }
+    }
+  ],
+  "wordpressStyles": [],
+  "themeStyles": [],
+  "scripts": [],
+  "main": "<section class=\"relative overflow-hidden border-b px-6 pb-14 pt-36 text-center md:px-12 md:pb-16 md:pt-40\" style=\"background:var(--background);color:var(--ink);border-color:color-mix(in oklab, var(--foreground) 10%, transparent)\"><div class=\"relative mx-auto max-w-[1440px]\"><h1 class=\"mx-auto max-w-3xl font-serif text-4xl leading-[1.05] md:text-5xl lg:text-6xl\" style=\"color:var(--ink)\">Connected Devices and AI</h1><p class=\"mx-auto mt-6 max-w-2xl text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-base\">How we use data from wearable devices you choose to connect to Clinic Hub, and how our AI assistant is used.</p><div class=\"mx-auto mt-10 max-w-2xl text-[0.65rem] uppercase tracking-[0.28em] text-[color:var(--bronze)]\">Last updated: 18 December 2026</div></div></section>\n\n<section class=\"mx-auto max-w-[1440px] px-6 py-20 md:px-12 md:py-28\"><div class=\"grid gap-12 lg:grid-cols-12 lg:gap-16\"><aside class=\"lg:col-span-4\"><div class=\"sticky top-32\"><div class=\"text-[0.65rem] uppercase tracking-[0.32em] text-[color:var(--bronze)]\">Contents</div><nav class=\"mt-6 max-h-[70vh] overflow-y-auto pr-4\"><ul class=\"space-y-3\"><li><a href=\"#introduction\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>Introduction</span></a></li><li><a href=\"#what-we-collect\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>What we collect</span></a></li><li><a href=\"#how-we-use\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>How we use it</span></a></li><li><a href=\"#legal-basis\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>Our legal basis</span></a></li><li><a href=\"#who-processes\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>Who processes it</span></a></li><li><a href=\"#ai\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>AI transparency statement</span></a></li><li><a href=\"#retention\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>How long we keep it</span></a></li><li><a href=\"#withdraw\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>How to withdraw</span></a></li><li><a href=\"#contact\" class=\"group flex items-start gap-3 text-sm transition-colors hover:text-[color:var(--bronze)]\" style=\"color:var(--muted-foreground)\"><span>Contact</span></a></li></ul></nav></div></aside><div class=\"space-y-16 lg:col-span-8 lg:space-y-20\"><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"introduction\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">Introduction</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Patients of The Schoeman Clinic can choose to connect a wearable device account, such as Oura, WHOOP or Garmin, to Clinic Hub, the clinic&#8217;s secure patient portal. This notice explains what we collect from those accounts, why, who processes it on our behalf, how our AI assistant is used, and how you can withdraw at any time.</p><p>It adds to our main <a href=\"/privacy/\" class=\"text-[color:var(--bronze)] transition-colors hover:text-[color:var(--ink)]\">Privacy Policy</a>, which continues to apply. Connecting a device is entirely optional and does not affect the care you receive.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"what-we-collect\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">What we collect</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Only after you agree in Clinic Hub and sign in to your device account to allow it, we receive daily summaries such as:</p><ul class=\"list-disc space-y-2 pl-5\"><li>Sleep duration and sleep score</li><li>Resting heart rate and heart rate variability</li><li>Steps and active minutes</li><li>Blood oxygen, VO2 max, readiness or recovery, and temperature change, where your device records them</li></ul><p>What you share is also controlled on the device provider&#8217;s own consent screen. We do not collect your location, GPS routes, contacts or messages. To keep the link working we also hold the provider&#8217;s identifier for your account and access keys, which are encrypted and never shown to anyone.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"how-we-use\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">How we use it</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Your device data is used only for your direct care:</p><ul class=\"list-disc space-y-2 pl-5\"><li>To show you and your clinic team your figures on your record, alongside your results and notes</li><li>To help your doctor review trends between appointments and tailor their advice</li><li>To highlight notable changes, such as a sustained fall in sleep or heart rate variability, to your care team for review</li></ul><p>It is never sold, never used for advertising or marketing, and never shared with anyone outside the service providers listed below.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"legal-basis\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">Our legal basis</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Information about your health is special category data. We rely on your explicit consent, which you give in Clinic Hub before connecting a device, and which you can withdraw at any time. Once connected, the data forms part of your medical record and is protected as such.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"who-processes\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">Who processes it</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>We use a small number of service providers who process data on our behalf, under contract and only on our instructions:</p><ul class=\"list-disc space-y-2 pl-5\"><li><strong>Vercel Inc.</strong>: hosts Clinic Hub</li><li><strong>Supabase Inc.</strong>: provides Clinic Hub&#8217;s secure database and storage</li><li><strong>Anthropic PBC</strong>: provides the AI assistant described below</li><li><strong>Your device provider</strong> (Oura, WHOOP or Garmin): sends us the summaries you have allowed, under its own privacy policy</li></ul><p>Where a provider processes data outside the UK, the transfer is protected by the safeguards UK data protection law requires. Nothing is sold or passed to any other third party.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"ai\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">AI transparency statement</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Clinic Hub includes an AI assistant, Claude, provided by Anthropic. Your clinic team can use it to summarise your record and answer questions about it, and the record it reads can include your device figures from the last 60 days.</p><ul class=\"list-disc space-y-2 pl-5\"><li>Your name, contact details and other identifiers are removed before anything is sent to the assistant</li><li>The assistant does not make decisions about your care: a clinician reviews everything it produces</li><li>Anthropic does not use this data to train its models</li></ul><p><strong>Your consent.</strong> The consent you give in Clinic Hub for connecting your wearables explicitly covers this use. If you withdraw it, your devices are disconnected and figures from them are no longer sent to the assistant.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"retention\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">How long we keep it</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>The link to your device account and its access keys are deleted as soon as you disconnect, withdraw your consent, or withdraw access on the device provider&#8217;s side. Figures already received remain part of your medical record and are kept for as long as we are required to keep medical records.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"withdraw\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">How to withdraw</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>You can stop sharing at any time, in any of these ways:</p><ul class=\"list-disc space-y-2 pl-5\"><li>In Clinic Hub, go to <strong>Wearables</strong> and choose <strong>Disconnect</strong></li><li>In Clinic Hub, turn off <strong>Connecting my wearables</strong> in your consents</li><li>In your device app, remove The Schoeman Clinic from your connected apps (for Garmin, in Garmin Connect)</li></ul><p>Collection stops straight away. You also have the rights described in our <a href=\"/privacy/\" class=\"text-[color:var(--bronze)] transition-colors hover:text-[color:var(--ink)]\">Privacy Policy</a>, including to see the data we hold, and to complain to the Information Commissioner&#8217;s Office.</p></div></section></div><div style=\"opacity:1;transform:none;transition:opacity 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms, transform 1000ms cubic-bezier(0.2,0.7,0.2,1) 0ms\"><section id=\"contact\" class=\"scroll-mt-32\"><h2 class=\"font-serif text-2xl md:text-3xl\" style=\"color:var(--ink)\">Contact</h2><div class=\"mt-5 space-y-4 text-sm leading-[1.85] text-[color:var(--muted-foreground)] md:text-[0.95rem]\"><p>Questions about this notice or your data are welcome.</p><p><a href=\"mailto:info@theschoemanclinic.com\" class=\"text-[color:var(--bronze)] transition-colors hover:text-[color:var(--ink)]\">info@theschoemanclinic.com</a></p></div></section></div></div></div></section>"
+}
