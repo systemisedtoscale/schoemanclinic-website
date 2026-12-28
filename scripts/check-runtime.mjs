@@ -16,6 +16,8 @@ const pages = await Promise.all(
 );
 // Third-party embeds (forms, maps, analytics) may log errors of their own when blocked or offline.
 const IGNORE = /msgsndr|leadconnector|typeform|google|facebook|semble|ERR_|Failed to load resource/i;
+// Cloudflare Turnstile, inside the LeadConnector forms, logs blank console errors.
+const TURNSTILE = /^https:\/\/challenges\.cloudflare\.com\//;
 
 const browser = await chromium.launch();
 let failures = 0;
@@ -24,7 +26,7 @@ async function check(path) {
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  page.on("console", (m) => m.type() === "error" && !IGNORE.test(m.text()) && errors.push(m.text()));
+  page.on("console", (m) => m.type() === "error" && !IGNORE.test(m.text()) && !TURNSTILE.test(m.location().url) && errors.push(m.text()));
   // /_vercel/ (Web Analytics, Speed Insights) is served only on Vercel deployments.
   page.on("response", (r) => r.url().startsWith(ORIGIN) && r.status() >= 400 && r.url() !== ORIGIN + path && !r.url().startsWith(`${ORIGIN}/_vercel/`) && errors.push(`${r.status()} ${r.url()}`));
   // Not "load": the hero video and third-party embeds can hold it back for a long time.
