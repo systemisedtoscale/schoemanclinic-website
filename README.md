@@ -61,7 +61,7 @@ node scripts/extract.mjs    # rebuild src/data/pages from scrape/raw (overwrites
 
 ## What differs from the live site
 
-- **Patient Portal**: a labelled button beside search in the header (an icon on phones), and links in the Patients menu, the mobile menu and the footer. All go to `PORTAL_LOGIN_URL`.
+- **Patient Portal**: a labelled button beside search in the header (an icon on phones), and links in the Patients menu, the mobile menu and the footer. All go to `PORTAL_LOGIN_URL`. Hidden, with Repeat Prescription, while `PORTAL_LINKS_LIVE` in `src/config/links.ts` is false (until Clinic Hub opens to patients).
 - **Navigation** (`src/config/navigation.ts`, shared by the header's mega menu and the mobile menu): Approach and The Clinic are one "About" menu; Conditions comes before Services; a new "Patients" menu gathers New Patients, Pricing, FAQs, Book a Follow-up, Repeat Prescription and Patient Portal; "Journal" reads "Insights" (the address stays `/journal/`, the listing's title is "Insights & Research"). The footer's columns follow the same groups. Repeat Prescription goes to the Typeform until the portal takes those requests (`REPEAT_PRESCRIPTION_URL` in `src/config/links.ts`). `compare-text.mjs` reports these menu links as differences on every page.
 - **Share images**: each page has its own 1200×630 PNG (`/og/<page>.png`), made at build time by `src/app/og/[...slug]/route.tsx` from the page's title, in the site's type (Cormorant Garamond and Inter, from `@fontsource`) and colours. `src/lib/og.ts` puts it in the page's `og:image` and `twitter:image` in place of WordPress's shared WebP. The URLs use the production domain, so link previews only work once the site is live there.
 - **SEO fixes**: the Insights listing's pages 2 and 3 have their own titles; three titles over 60 characters were shortened, and descriptions that WordPress had cut off mid-sentence with "…" were rewritten to under 155; the sitemap gives each page's last-modified date.
@@ -83,7 +83,9 @@ Next steps: turn the page sections into React components with Tailwind compiled 
 - it is `noindex, nofollow`, so it stays out of the sitemap; it is not in the site search (`search-catalog.json`), `llms.txt` or the navigation;
 - its share image tags are written in its JSON, because `lib/og.ts` only adds them to indexed pages.
 
-To publish: set `robots` to `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`, remove the hand-written `og:image*` and `twitter:image` tags (the generated ones take over), and add the page to the search catalogue. Still open: the price (`BRIDGE_PRICE`, £445 against £360 in the working notes), the booking link (`BRIDGE_BOOKING_URL` points at the page's own contact strip until Clinic Hub takes bookings with payment), Cécile's campaign portrait (a 4:5 placeholder in the hero), the medical wording Gina must approve, the cancellation and refund policy, and the empty price cells in the table.
+To publish: set `robots` to `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`, remove the hand-written `og:image*` and `twitter:image` tags (the generated ones take over), and add the page to the search catalogue.
+
+Settled in December 2026: the price (`BRIDGE_PRICE`, £445), Cécile's portrait and films, and the booking link (`BRIDGE_BOOKING_URL`: Clinic Hub makes the Stripe payment page and returns the payer to `/twelve-week-bridge/thank-you/`). Still open: Gina's approval of the medical wording, the cancellation and refund policy, and the empty price cells in the table.
 
 ## Deploying
 
