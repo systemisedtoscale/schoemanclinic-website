@@ -75,7 +75,7 @@ export function MobileMenu() {
             info@theschoemanclinic.com
           </a>{" "}
           <p className="tsc-menu__addr">
-            96 Harley Street, London W1G 7HY
+            146 Harley Street (The London Clinic), London W1G 7LD
             <br />
             Wimbledon, SW19
           </p>

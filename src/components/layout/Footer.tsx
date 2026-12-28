@@ -143,14 +143,14 @@ export function Footer() {
             <div className="text-[0.65rem] uppercase tracking-[0.32em] text-[color:var(--bronze)]">Contact</div>
             <div className="tsc-foot__contact">
               <address>
-                96 Harley Street
+                146 Harley Street (The London Clinic)
                 <br />
-                London W1G 7HY
+                London W1G 7LD
               </address>
               <address>
                 4 St Marks Place
                 <br />
-                Wimbledon, London SW19 7NP
+                Wimbledon, London SW19 7ND
               </address>
               <div className="tsc-foot__contact-direct">
                 <a href="tel:+442030063224">+44 (0)20 3006 3224</a>
