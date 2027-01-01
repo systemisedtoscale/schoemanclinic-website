@@ -5,13 +5,22 @@
 		var measurementId = "G-T3BD51P8Z2";
 		var legacyMeasurementId = "G-1XD1QZMYBM";
 		var tagManagerId = "GTM-5M9W4C66";
-		var facebookPixelId = "1707214880354311";
+		// The clinic's own Meta pixel. It runs only on the pages listed in src/config/meta-pixel.ts.
+		var facebookPixelId = "1813005196433455";
+		var facebookAllowedHere = document.currentScript.getAttribute('data-meta-pixel') === 'allowed';
+		var enquiryFormOrigin = 'https://api.leadconnectorhq.com';
+		var enquiryFormSelector = 'iframe[data-form-id="Uj3kQ6TSEtqDtjFn30R6"]';
+		var guideFormSelector = 'form[action="/api/guide-signup/"]';
+		var guideJoinedPath = '/womens-health-guide/joined/';
+		var guideSentKey = 'schoeman-guide-sent';
 		var enabled = true;
 		var isLeadConfirmation = false;
 		var loaded = false;
 		var facebookLoaded = false;
 		var trackingReady = false;
 		var analyticsGranted = false;
+		var advertisingGranted = false;
+		var enquiryLeadRecorded = false;
 
 		window.dataLayer = window.dataLayer || [];
 		window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -61,7 +70,13 @@
 		};
 
 		function schoemanLoadFacebookPixel() {
-			if (facebookLoaded || !enabled || !facebookPixelId) return;
+			if (!enabled || !facebookPixelId || !facebookAllowedHere) return;
+			// A search address (/?s=...) holds what the visitor typed.
+			if (/[?&]s=/.test(window.location.search)) return;
+			if (facebookLoaded) {
+				window.fbq('consent', 'grant');
+				return;
+			}
 			facebookLoaded = true;
 
 			if (!window.fbq) {
@@ -73,6 +88,7 @@
 				window.fbq.push = window.fbq;
 				window.fbq.loaded = true;
 				window.fbq.version = '2.0';
+				window.fbq.disablePushState = true; // one PageView a page, whatever scripts do to the address
 				window.fbq.queue = [];
 				window._fbq = window.fbq;
 
@@ -82,11 +98,95 @@
 				document.head.appendChild(script);
 			}
 
+			// No automatic events: they read button text, form fields and page details. Nor does init get any
+			// customer details (advanced matching). Only the events named in this file are sent, bare.
+			window.fbq('set', 'autoConfig', false, facebookPixelId);
 			window.fbq('init', facebookPixelId);
 			window.fbq('track', 'PageView');
-			if (isLeadConfirmation) {
-				window.fbq('track', 'Lead');
+			recordGuideLead();
+		}
+
+		// The choice as stored now, in case it was withdrawn in another tab.
+		function advertisingStillGranted() {
+			return advertisingGranted && /(^|[;,\s=])advertisement:yes(,|;|$)/.test(document.cookie);
+		}
+
+		// Meta's standard Lead event, with no parameters: nothing about the person, the form or the page.
+		function recordFacebookLead() {
+			if (!facebookLoaded || !advertisingStillGranted()) return;
+			window.fbq('track', 'Lead');
+		}
+
+		// The guide form is a normal form post that ends on the "joined" page. That page alone does not prove
+		// a signup (it can be reloaded or bookmarked), so the form leaves a note for it, with consent only.
+		function recordGuideLead() {
+			if (window.location.pathname !== guideJoinedPath) return;
+			try {
+				if (!window.sessionStorage.getItem(guideSentKey)) return;
+				window.sessionStorage.removeItem(guideSentKey);
+			} catch (error) {
+				return;
 			}
+			recordFacebookLead();
+		}
+
+		function forgetGuideForm() {
+			try {
+				window.sessionStorage.removeItem(guideSentKey);
+			} catch (error) {
+				// Storage is blocked, so there is nothing to forget.
+			}
+		}
+
+		document.addEventListener('submit', function (event) {
+			if (!event.target.matches || !event.target.matches(guideFormSelector)) return;
+			if (!facebookLoaded || !advertisingStillGranted()) return;
+			try {
+				window.sessionStorage.setItem(guideSentKey, '1');
+			} catch (error) {
+				// Storage is blocked: this signup is not counted.
+			}
+		});
+
+		// The enquiry form is LeadConnector's, in an iframe. Once an enquiry has been accepted it posts
+		// ['set-sticky-contacts', 'embedded_iframe_...', ...] to the page, which LeadConnector's own embed
+		// script reads as "lead collected". Only those two labels are looked at; the message's other parts
+		// are never read or passed on.
+		window.addEventListener('message', function (event) {
+			if (enquiryLeadRecorded || event.origin !== enquiryFormOrigin || !Array.isArray(event.data)) return;
+			if (event.data[0] !== 'set-sticky-contacts') return;
+			if (String(event.data[1]).indexOf('embedded_iframe_') !== 0) return;
+
+			var fromEnquiryForm = Array.prototype.some.call(
+				document.querySelectorAll(enquiryFormSelector),
+				function (frame) { return frame.contentWindow === event.source; }
+			);
+			if (!fromEnquiryForm) return;
+			enquiryLeadRecorded = true;
+			recordFacebookLead();
+		});
+
+		function clearFacebookStorage() {
+			var labels = window.location.hostname.split('.');
+			['_fbp', '_fbc'].forEach(function (name) {
+				document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
+				for (var i = 0; i < labels.length; i += 1) {
+					document.cookie = name + '=; Max-Age=0; path=/; domain=.' + labels.slice(i).join('.') + '; SameSite=Lax';
+				}
+			});
+			try {
+				// Meta's script also keeps the last outside website the visitor came from.
+				window.localStorage.removeItem('lastExternalReferrer');
+				window.localStorage.removeItem('lastExternalReferrerTime');
+			} catch (error) {
+				// Storage is blocked, so there is nothing to clear.
+			}
+		}
+
+		function stopFacebookPixel() {
+			if (facebookLoaded) window.fbq('consent', 'revoke');
+			clearFacebookStorage();
+			forgetGuideForm();
 		}
 
 		function clearGoogleCookies() {
@@ -112,17 +212,20 @@
 				consent.isUserActionCompleted &&
 				categories.analytics
 			);
-			var advertisingGranted = Boolean(
+			// People who answered the banner before it asked about advertising have no stored answer for it,
+			// which reads as no.
+			advertisingGranted = Boolean(
 				consent &&
 				consent.isUserActionCompleted &&
-				(categories.advertisement || categories.marketing)
+				categories.advertisement
 			);
 
 			window.gtag('consent', 'update', {
 				analytics_storage: analyticsGranted ? 'granted' : 'denied',
-				ad_storage: advertisingGranted ? 'granted' : 'denied',
-				ad_user_data: advertisingGranted ? 'granted' : 'denied',
-				ad_personalization: advertisingGranted ? 'granted' : 'denied'
+				// The banner's advertising choice names Meta only, so Google's advertising signals stay off.
+				ad_storage: 'denied',
+				ad_user_data: 'denied',
+				ad_personalization: 'denied'
 			});
 
 			if (analyticsGranted) {
@@ -133,6 +236,8 @@
 
 			if (advertisingGranted) {
 				schoemanLoadFacebookPixel();
+			} else if (consent) {
+				stopFacebookPixel();
 			}
 		}
 
@@ -178,6 +283,7 @@
 		});
 
 		document.addEventListener('cookieyes_consent_update', applyCookieYesConsent);
+		document.addEventListener('schoeman-consent-ready', applyCookieYesConsent);
 		window.addEventListener('load', applyCookieYesConsent, { once: true });
 	})(window, document);
 	
