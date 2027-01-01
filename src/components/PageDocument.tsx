@@ -32,7 +32,7 @@ export function PageDocument({ page, children }: { page: PageData; children: Rea
       <head>
         <SiteIcons />
         <SeoTags tags={seoWithShareImage(page)} />
-        <Analytics />
+        <Analytics path={page.path} />
         <WordPressStyles styles={page.wordpressStyles} />
         <ThemeStyles styles={page.themeStyles} />
         <CookieConsentHead />
