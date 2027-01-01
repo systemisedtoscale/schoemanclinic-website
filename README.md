@@ -16,7 +16,8 @@ A rebuild of https://theschoemanclinic.com in Next.js (App Router, React, TypeSc
 | `src/components/scripts/` | `ThemeScripts` loads the cookie banner script, `site.js` and the page's own scripts. `SearchCatalog` is the list the search suggests from. |
 | `src/data/pages/<slug>.json` | Each page: its SEO tags, which WordPress and theme styles and scripts it loads, and the markup of its `<main>`. |
 | `src/data/search-catalog.json` | The pages and text the search dialog suggests. |
-| `src/inline/` | Scripts and styles printed inline in the `<head>`, byte for byte as WordPress printed them. |
+| `src/inline/` | Scripts and styles printed inline in the `<head>`, as WordPress printed them, apart from `analytics.js` and the cookie banner, which are edited here. |
+| `src/config/meta-pixel.ts` | The pages where the Meta pixel may load, after advertising consent. Condition, treatment and journal pages are left out on purpose. |
 | `src/config/links.ts` | The portal login address. Change it here when the portal moves to the clinic's domain. |
 | `src/config/prices.ts` | Prices quoted in page copy. Page JSON writes `{{BRIDGE_PRICE}}` (or `{{BRIDGE_BOOKING_URL}}` from `links.ts`) and `src/lib/pages.ts` fills it in, so each value lives in one place; an unknown name fails the build. |
 | `src/styles/tailwind.css` | Tailwind CSS v4 for new markup, with the `tw:` prefix (see below). |
@@ -29,6 +30,12 @@ New markup uses Tailwind CSS v4, compiled here (`src/styles/tailwind.css`, `post
 ### The theme scripts and React
 
 `site.js` and the cookie banner change the page's markup (they add the footer accordions, the custom selects, the banner). They run from `ThemeScripts` once React has hydrated the page: run any earlier, and React finds markup it did not render and replaces the page. Links are plain `<a>` tags, so every page is a full page load, as on the live site.
+
+### Analytics, the Meta pixel and consent
+
+`src/inline/analytics.js` loads Google Analytics after analytics consent and the clinic's Meta pixel after advertising consent, never before. The pixel sends `PageView`, and a bare `Lead` when the enquiry form or the women's health guide form succeeds: no names, form content or other parameters, and Meta's automatic events are off. Meta still receives the page's address, so the pixel runs only on the pages in `src/config/meta-pixel.ts`; the other pages set a `strict-origin` referrer so their address does not reach Meta from the next page either.
+
+A category in `src/inline/cookie-law-info-config.js` gets a switch in the preferences panel only if it lists at least one cookie.
 
 ## Commands
 

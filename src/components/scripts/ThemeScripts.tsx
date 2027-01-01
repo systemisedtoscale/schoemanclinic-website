@@ -37,6 +37,11 @@ export function ThemeScripts({ scripts }: { scripts: PageScript[] }) {
       script.id = id;
       script.src = src;
       script.async = false; // keep the order
+      if (name === "cookie-law-info") {
+        // It can run after the page's load event, and announces only new choices: tell analytics.js that a
+        // returning visitor's stored choice can now be read.
+        script.addEventListener("load", () => document.dispatchEvent(new Event("schoeman-consent-ready")));
+      }
       document.body.appendChild(script);
     }
   }, [key]);
